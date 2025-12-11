@@ -1,0 +1,14 @@
+import React from 'react';
+import FlappyGame from './components/FlappyGame';
+
+function App() {
+  return (
+    <div className="w-screen h-screen bg-gray-900 flex justify-center items-center">
+      <div className="w-full h-full relative max-w-[800px] max-h-[1000px] bg-sky-200 overflow-hidden shadow-2xl md:rounded-xl">
+        <FlappyGame />
+      </div>
+    </div>
+  );
+}
+
+export default App;
